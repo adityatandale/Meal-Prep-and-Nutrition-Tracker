@@ -1,0 +1,37 @@
+food_name,category,serving_size_g,calories,protein_g,carbs_g,fat_g
+Chicken Breast,Protein,100,165,31,0,3.6
+Salmon,Protein,100,208,20,0,13
+Eggs,Protein,50,72,6.3,0.4,4.8
+Paneer,Protein,100,265,18,1.2,20.8
+Tofu,Protein,100,76,8,1.9,4.8
+Greek Yogurt,Protein,100,59,10,3.6,0.4
+Lentils (cooked),Protein,100,116,9,20,0.4
+Chickpeas (cooked),Protein,100,164,8.9,27.4,2.6
+Milk,Dairy,250,146,7.7,11,7.9
+Cheese,Dairy,30,120,7,1,10
+Butter,Fat,10,72,0.1,0,8.1
+Olive Oil,Fat,10,88,0,0,10
+Almonds,Fat,28,164,6,6,14
+Peanut Butter,Fat,32,188,8,6,16
+White Rice (cooked),Carb,100,130,2.7,28,0.3
+Brown Rice (cooked),Carb,100,112,2.6,23.5,0.9
+Roti/Chapati,Carb,40,120,3.1,18,3.7
+Oats,Carb,40,150,5,27,3
+White Bread,Carb,30,79,2.7,15,1
+Pasta (cooked),Carb,100,131,5,25,1.1
+Potato (boiled),Vegetable,150,130,2.7,30,0.2
+Sweet Potato,Vegetable,150,129,2.3,30,0.2
+Broccoli,Vegetable,100,34,2.8,7,0.4
+Spinach,Vegetable,100,23,2.9,3.6,0.4
+Carrot,Vegetable,100,41,0.9,10,0.2
+Tomato,Vegetable,100,18,0.9,3.9,0.2
+Onion,Vegetable,100,40,1.1,9.3,0.1
+Cucumber,Vegetable,100,15,0.7,3.6,0.1
+Banana,Fruit,120,107,1.3,27.4,0.4
+Apple,Fruit,180,94,0.5,25,0.3
+Orange,Fruit,130,62,1.2,15.4,0.2
+Mango,Fruit,165,99,1.4,24.7,0.6
+Avocado,Fat,150,240,3,12.8,22
+Black Beans (cooked),Protein,100,132,8.9,23.7,0.5
+Quinoa (cooked),Carb,100,120,4.4,21.3,1.9
+Whey Protein Powder,Protein,30,120,24,3,1.5

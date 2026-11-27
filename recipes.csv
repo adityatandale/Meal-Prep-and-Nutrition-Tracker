@@ -1,0 +1,13 @@
+recipe_name,ingredients,instructions,calories,protein_g,carbs_g,fat_g,prep_time_min
+Chicken and Rice Bowl,"Chicken Breast,White Rice (cooked),Broccoli,Olive Oil","1. Cook rice. 2. Pan-sear chicken breast until cooked through. 3. Steam broccoli. 4. Combine in a bowl and drizzle with olive oil.",520,45,55,12,25
+Veggie Omelette,"Eggs,Spinach,Tomato,Onion,Cheese","1. Whisk eggs. 2. Saute onion, tomato, spinach. 3. Pour eggs over veggies in pan. 4. Top with cheese and fold.",380,26,6,26,10
+Paneer and Roti,"Paneer,Roti/Chapati,Onion,Tomato","1. Saute onion and tomato. 2. Add cubed paneer and cook 5 min. 3. Serve with warm roti.",450,24,32,26,20
+Greek Yogurt Parfait,"Greek Yogurt,Banana,Almonds,Peanut Butter","1. Layer yogurt in a bowl. 2. Slice banana on top. 3. Add almonds and a spoon of peanut butter.",420,20,38,20,5
+Lentil Soup,"Lentils (cooked),Onion,Carrot,Tomato,Olive Oil","1. Saute onion and carrot in oil. 2. Add tomato and cooked lentils. 3. Add water, simmer 15 min.",310,17,45,7,30
+Salmon and Sweet Potato,"Salmon,Sweet Potato,Spinach,Olive Oil","1. Roast sweet potato at 200C for 25 min. 2. Pan-sear salmon in olive oil. 3. Wilt spinach in same pan. Serve together.",560,32,32,30,35
+Tofu Stir Fry,"Tofu,Broccoli,Carrot,Onion,Olive Oil","1. Press and cube tofu, pan-fry until golden. 2. Stir fry broccoli, carrot, onion. 3. Combine and season.",340,18,20,20,20
+Protein Oats,"Oats,Whey Protein Powder,Banana,Peanut Butter","1. Cook oats with water or milk. 2. Stir in protein powder off heat. 3. Top with banana slices and peanut butter.",480,35,55,14,8
+Chickpea Salad,"Chickpeas (cooked),Tomato,Cucumber,Onion,Olive Oil","1. Combine chickpeas, chopped tomato, cucumber, and onion. 2. Dress with olive oil and salt.",340,14,42,13,10
+Quinoa Power Bowl,"Quinoa (cooked),Black Beans (cooked),Avocado,Tomato,Spinach","1. Combine cooked quinoa and black beans. 2. Add sliced avocado, tomato, and spinach. 3. Toss and serve.",480,18,60,18,15
+Peanut Butter Banana Toast,"White Bread,Peanut Butter,Banana","1. Toast bread. 2. Spread peanut butter. 3. Top with sliced banana.",350,10,45,15,5
+Egg and Avocado Toast,"White Bread,Eggs,Avocado,Tomato","1. Toast bread. 2. Fry or poach eggs. 3. Mash avocado onto toast, top with egg and tomato slices.",420,18,30,25,12
